@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Next-generation enterprise AI SaaS workspace and analytics platform with intelligent multi-model playgrounds, AI chat, code assistant, writing tools, image studio, project workflows, team collaboration, and real-time usage analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
